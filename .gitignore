@@ -1,0 +1,7 @@
+.env
+data.db
+data.db-*
+server
+web/node_modules/
+web/dist/
+*.log

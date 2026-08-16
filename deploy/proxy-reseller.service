@@ -1,0 +1,17 @@
+[Unit]
+Description=Proxy Reseller
+After=network.target redis.service
+
+[Service]
+Type=simple
+User=proxyapi
+WorkingDirectory=/opt/proxy-reseller
+EnvironmentFile=/opt/proxy-reseller/.env
+ExecStart=/opt/proxy-reseller/server
+Restart=always
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target
